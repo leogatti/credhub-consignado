@@ -22,4 +22,4 @@ AI-native conversational agent for payroll loans (crédito consignado) in Brazil
 
 ## Author
 
-Leonardo Gatti - AI Product Engineer in transition
+Leonardo Gatti - AI Product Engineer
